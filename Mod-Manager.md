@@ -1,0 +1,3 @@
+<img width="1012" height="618" alt="Mod manager" src="https://github.com/user-attachments/assets/5ba22576-66c0-4aec-9f0a-8902d32e0041" />
+
+Mod are modification files for Minecraft. Mods can add new features (Blocks, items, settings etc.) remove features, change the source code and access your pc and operating system. Most of the mods don't access your system. You can't use the mods if you set the loader to "Vanilla". In the mod manager, you can view, donwload, delete, import and update your mods in it. You can search the mods using searchbar.
